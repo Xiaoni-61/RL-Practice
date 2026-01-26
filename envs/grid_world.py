@@ -1,6 +1,6 @@
 
 class GridWorldEnv:
-    def __init__(self, height=10, width=10, start=(0, 0), target=(9, 9), obstacles=None, forbidden=None, forbidden_reward=-10):
+    def __init__(self, height=10, width=10, start=(0, 0), target=(9, 9), obstacles=None, forbidden=None, forbidden_reward=-100):
         self.height = height
         self.width = width
         self.start = start
